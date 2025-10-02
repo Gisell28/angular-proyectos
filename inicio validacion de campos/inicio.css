@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: 
+  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://d2kd1atb170pxv.cloudfront.net/var/site/storage/images/1/4/7/0/50741-3-esl-ES/5d918631669e-AdobeStock_833477820-1-1-.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+
+.login-box {
+  background: #458aaa;
+  padding: 70px 40px 40px;
+  border-radius: 5px;
+  width: 300px;
+}  
+
+
+
+.login-box h2 {
+  text-align: center;
+}
+
+input {
+  width: 92%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #458aaa;
+  border-radius: 3px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #176ebe;
+  color: #fcfcfc;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #007777;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+.success {
+  color: green;
+  font-size: 0.9em;
+}

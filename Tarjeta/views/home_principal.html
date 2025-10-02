@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Billetera - Home</title>
+    <link rel="stylesheet" href="/views/resources/css/home_principal.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="left">
+        <span>Buen día, <strong id="nombre"></strong></span>
+      </div>
+      <div class="right">
+        <div class="user-img">
+        <img src="https://cdn-icons-png.flaticon.com/512/552/552721.png" alt="Usuario" class="user-img" />
+        </div>
+        <a href="/index.html" class="logout">Salir</a>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="saldo">
+        <h3>Total saldo</h3>
+        <span id="saldo"></span></p>
+      </section>
+
+      <section class="transacciones">
+        <h2>Transacciones recientes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th>Monto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="https://wepago.com/_nuxt/img4_method.CHs-3iGj.png" alt="" /> Transferencia a Maria Lopez</td>
+              <td class="positivo">+370.000</td>
+            </tr>
+            <tr>
+              <td><img src="https://ccctunal.co/wp-content/uploads/2024/02/frisby.png" alt="" /> Consignación a pollo frisby</td>
+              <td class="negativo">-250.000</td>
+            </tr>
+            <tr>
+              <td><img src="https://milenioplazacc.co/wp-content/uploads/2019/09/koaj.png" alt="" /> Transferencia a KOAJ</td>
+              <td class="positivo">+450.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </body>
+  <script src="/views/resources/js/home_principal.js"></script>
+</html>

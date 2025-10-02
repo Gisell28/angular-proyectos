@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/views/resources/css/ingreso_code.css" />
+    <title>Ingresar Código</title>
+  </head>
+  <body>
+    <div class="main-container">
+
+      <div class="container1">
+        <img
+          src="https://images.vexels.com/media/users/3/140759/isolated/preview/328ff48684eef92268d8e22b173925ac-hombre-de-dibujos-animados-pensando.png"
+          alt="Imagen"
+        />
+      </div>
+
+      <div class="container2">
+        <div class="card">
+          <h2>Hola <strong id="nombreUsuario"></strong> !!!</h2>
+          <p class="subtext">Digite el código de verificación</p>
+
+          <div class="code" id="otp">
+            <input type="text" maxlength="1" />
+            <input type="text" maxlength="1" />
+            <input type="text" maxlength="1" />
+            <input type="text" maxlength="1" />
+            <input type="text" maxlength="1" />
+          </div>
+
+          <p id="mensajeError" class="error"></p>
+        </div>
+
+        <div class="btn_div">
+          <button class="btn">Siguiente</button>
+          <div class="centrar">
+            <a id="btnGenerarCodigo" class="generar">Generar nuevo código</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/views/resources/js/ingresar_code.js"></script>
+  </body>
+</html>
+

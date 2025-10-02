@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.header {
+  background-color: #a551cc;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.user-img {
+  background-color: #ffffff;
+}
+.user-img {
+  width: 42px;
+  height: 40px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.logout {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 30px;
+}
+
+.saldo {
+  background: #a551cc;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.saldo h1 {
+  margin: 10px 0 0;
+}
+
+.transacciones {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.transacciones table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transacciones th {
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.transacciones td {
+  padding: 10px 0;
+}
+
+.transacciones img {
+  width: 54px;
+  height: 50px;
+  margin-right: 8px;
+  vertical-align: middle;
+  border-radius: 30%;
+}
+
+.positivo {
+  color: green;
+  font-weight: bold;
+}
+
+.negativo {
+  color: red;
+  font-weight: bold;
+}

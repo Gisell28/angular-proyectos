@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/views/resources/css/code.css" />
+    <title>Código de Verificación</title>
+  </head>
+  <body>
+    <div class="main-container">
+     
+      <div class="container1">
+        <img
+          src="https://cdn-icons-png.flaticon.com/256/17188/17188780.png"
+          alt="Imagen"
+        />
+      </div>
+
+     
+      <div class="container2">
+        <div class="card">
+          <h2>código de verificación</h2>
+          <p class="subtext">código de verificación para tu cuenta</p>
+          <div class="code" id="otp">00000</div>
+          <p class="timer">
+            El código se actualizará en
+            <span class="countdown" id="countdown">10s</span>
+          </p>
+        </div>
+        <div class="btn_div">
+          <button id="btnSiguiente" style="display: none" class="btn">
+            Siguiente
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/views/resources/js/code.js"></script>
+  </body>
+</html>

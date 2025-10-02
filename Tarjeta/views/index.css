@@ -1,0 +1,80 @@
+html, 
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+body {
+  background-image:linear-gradient(rgba(255, 255, 255, 0.315), rgba(255,255,255,0.5)), 
+    url("https://gerente.com/co/wp-content/uploads/sites/16/2020/02/mujer-con-celular.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+footer {
+  background: linear-gradient(
+    rgba(190, 0, 111, 0.459)
+  );
+}
+
+
+.contenedor {
+  display: flex;
+  align-items: center;   
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%; 
+}
+
+div.border_logo {
+    display: flex;
+  align-items: center;   
+  justify-content: center;
+    background-color: rgb(255, 255, 255);
+      border-radius: 50%;
+      margin-top: 100px;
+      width: 120px;
+      height: 120px;
+
+    
+}
+img.logo {
+  width: 100px; 
+}
+div.trasacciones{
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+h2 {
+    margin: 0;
+    font-size: 32px;
+    color: white;
+    text-shadow: 3px 3px 2px rgba(0, 0, 0, 0.932);
+        
+}
+img.icon_seguro{
+    margin-top: 150px;
+    width: 34px ;
+}
+p.text_trasacciones{
+    color: rgb(0, 0, 0);
+    font-size: 31px;
+}
+footer {
+  display: flex;
+  justify-content: center;
+   font-family: 'Poppins', sans-serif;
+      color: white;
+      font-size: 25px;
+}
+
+
+
