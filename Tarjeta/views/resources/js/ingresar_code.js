@@ -28,7 +28,7 @@ document.querySelector(".btn").addEventListener("click", () => {
 
   if (ingresado === codigoGuardado) {
     mensajeError.textContent = "";
-    window.location.href = "/views/home_principal.html";
+    window.location.href = "/Tarjeta/views/home_principal.html";
   } else {
     mensajeError.textContent = " El código ingresado es incorrecto";
   }
@@ -36,5 +36,5 @@ document.querySelector(".btn").addEventListener("click", () => {
 
 btnGenerarNuevo.addEventListener("click", () => {
   localStorage.setItem("flujo", "nuevo_codigo");
-  window.location.href = "/views/code.html";
+  window.location.href = "/Tarjeta/views/code.html";
 });

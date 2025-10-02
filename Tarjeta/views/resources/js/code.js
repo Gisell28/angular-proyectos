@@ -23,20 +23,20 @@ document.addEventListener("DOMContentLoaded", () => {
   const btnSiguiente = document.getElementById("btnSiguiente");
 
   if (flujo === "nuevo_codigo") {
-    // Si vienes desde Generar nuevo código
+
     btnSiguiente.style.display = "inline-block";
     btnSiguiente.addEventListener("click", () => {
       localStorage.setItem("codigo_guardado", codigoActual);
       localStorage.setItem("flujo", "desde_code_final");
-      window.location.href = "/views/ingresar_code.html";
+      window.location.href = "/Tarjeta/views/ingresar_code.html";
     });
   } else {
-    // Primera vez
+
     btnSiguiente.style.display = "inline-block";
     btnSiguiente.addEventListener("click", () => {
       localStorage.setItem("codigo_guardado", codigoActual);
       localStorage.setItem("flujo", "desde_code_inicial");
-      window.location.href = "/views/datos_presonales.html";
+      window.location.href = "/Tarjeta/views/datos_presonales.html";
     });
   }
 });

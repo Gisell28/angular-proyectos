@@ -27,6 +27,6 @@ document.addEventListener("DOMContentLoaded", () => {
     console.log(" Nombre ingresado:", nombre);
     console.log(" Saldo ingresado:", saldo);
 
-    window.location.href = "/views/ingresar_code.html";
+    window.location.href = "/Tarjeta/views/ingresar_code.html";
   });
 });
